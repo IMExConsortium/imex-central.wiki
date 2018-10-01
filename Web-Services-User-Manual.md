@@ -33,7 +33,7 @@ records, as specified in the Access Control List (ACL).
 [HTTP basic authentication](http://en.wikipedia.org/wiki/Basic_access_authentication) over 
 a secure [HTTPS](http://en.wikipedia.org/wiki/Https) communication channel is used. NOTE: In 
 case a Java client is used, SSL certificate must be downloaded from the server and made 
-available to the client's SSL-layer library as described [here](https://github.com/IMExConsortium/imex-central/wiki/SSL-Certificate-Installation).   
+available to the client's SSL-layer library as described [here](https://github.com/IMExConsortium/imex-central/wiki/SSL-Client-Configuration).   
  
 ## Methods
 
