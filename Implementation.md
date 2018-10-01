@@ -1,0 +1,1 @@
+ImexCentral portal is a JAX-WS/Struts 2-based application. It uses Spring 2 framework for object creation and configuration. Additional JSON files are used to store run-time configurable settings. 
