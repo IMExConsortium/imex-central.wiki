@@ -3,8 +3,8 @@ to exchange supplementary data files.  [ImexCentral](https://imexcentral.org/ice
 
 ## Software
 
-   * https://github.com/IMExConsortium/imex-central/wiki/Design-Goals
-   * [wiki:Implementation Implementation]
+   * [Design Goals/Specification ](https://github.com/IMExConsortium/imex-central/wiki/Design-Goals)
+   * [Implementation](https://github.com/IMExConsortium/imex-central/wiki/Implementation)
 
 ## Users' Manual
 
