@@ -1,5 +1,5 @@
 
-= !ImexCentral Developers' Site =
+# ImexCentral Developers' Site
 
 [https://imexcentral.org/icentral ImexCentral] tracks the status of individual publications as they progress through the curation pipelines 
 of the [http://www.imexconsortium.org IMEx Consortium] partners.  It replaced ''RegIMEx'' - the original server that was used to assign unique 
@@ -8,18 +8,18 @@ provides curators with tools supporting collaborative curation efforts. These in
 to exchange supplementary data files.  [https://imexcentral.org/icentral ImexCentral] can be accessed directly through its own, stand-alone Web
 interface but also through a set of Web services that can be used to integrate it with curation pipelines of individual databases. 
 
-== Software ==
+# Software
 
    * [wiki:Design Design Goals/Specification]
    * [wiki:Implementation Implementation]
 
-== User Manual ==
+# User Manual ==
 
    * [wiki:GuiManual GUI User Manual]
    * [wiki:WsManual Web Services User Manual]
    * [wiki:UserAccounts User Account Conventions]
 
-== Source Code Access == 
+# Source Code Access
 
 The source code of the is available from a [http://subversion.tigris.org/ subversion] 
 repository located at https://imex.mbi.ucla.edu/svn/central. The most recent version of 
@@ -33,7 +33,7 @@ NOTE: Anonymous (i.e. unlogged) users can only check the code out. Please email 
 
 Relevant [wiki:Maven_artifacts Maven artifacts] can be found on the public Archiva repository located at [http://imex.mbi.ucla.edu/archiva]
 
-== Server locations ==
+# Server locations
 
  * Bleeding-edge developer's version can be found (if up - it's my - lukasz@mbi.ucla.edu - personal working copy ;o) at http://dip.doe-mbi.ucla.edu:55508/icentral
  * Permanent test site is located at [https://imexcentral.org/icentraltest]. It accesses an autonomous, test copy of the database that is not related on any way to the production data.  It can be thus used for extensive testing of the Web service clients, state/transition models, role/privilege arrangements, ''etc.''     
