@@ -1,6 +1,3 @@
-
-# ImexCentral Developers' Site
-
 [ImexCentral](https://imexcentral.org/icentral) tracks the status of individual publications as they progress through the curation pipelines of the [IMEx Consortium](http://www.imexconsortium.org) partners.  It replaced ''RegIMEx'' - the original server that was used to assign unique keys to publications curated within IMEx.  Besides generation of unique, IMEx-wide identifiers, [ImexCentral](https://imexcentral.org/icentral) provides curators with tools supporting collaborative curation efforts. These include the ability to comment on individual publications and 
 to exchange supplementary data files.  [ImexCentral](https://imexcentral.org/icentral) can be accessed directly through its own, stand-alone Web interface and also through a set of Web services that can be used to integrate it with curation pipelines of individual databases. 
 
