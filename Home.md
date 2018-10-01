@@ -6,14 +6,14 @@ to exchange supplementary data files.  [ImexCentral](https://imexcentral.org/ice
    * [Design Goals/Specification ](https://github.com/IMExConsortium/imex-central/wiki/ImexCentral-Design-Goals)
    * [Implementation](https://github.com/IMExConsortium/imex-central/wiki/Implementation)
 
+## Maven artifacts
+Relevant [Maven](https://maven.apache.org/) artifacts can be found on the public Archiva repository located at [https://imex.mbi.ucla.edu/archiva](https://imex.mbi.ucla.edu/archiva)
+
 ## User Manuals
 
    * [GUI User Manual](https://imexcentral.org/icentral/page?id=help)
    * [Web Services User Manual](https://github.com/IMExConsortium/imex-central/wiki/Web-Services-User-Manual)
    * [User Account Conventions](https://github.com/IMExConsortium/imex-central/wiki/User-Account-Conventions)
-
-## Maven artifacts
-Relevant [Maven](https://maven.apache.org/) artifacts can be found on the public Archiva repository located at [https://imex.mbi.ucla.edu/archiva](https://imex.mbi.ucla.edu/archiva)
 
 ## Server locations
  * Permanent test site is located at [https://imexcentral.org/icentraltest](https://imexcentral.org/icentraltest). It accesses an autonomous, test copy of the database that is not related in any way to the production data.  It can be thus used for extensive testing of the Web service clients, state/transition models, role/privilege arrangements, _etc._  
