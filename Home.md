@@ -6,7 +6,7 @@ to exchange supplementary data files.  [ImexCentral](https://imexcentral.org/ice
    * [Design Goals/Specification ](https://github.com/IMExConsortium/imex-central/wiki/ImexCentral-Design-Goals)
    * [Implementation](https://github.com/IMExConsortium/imex-central/wiki/Implementation)
 
-## Users' Manual
+## User Manuals
 
    * [GUI User Manual](https://imexcentral.org/icentral/page?id=help)
    * [Web Services User Manual](https://github.com/IMExConsortium/imex-central/wiki/Web-Services-User-Manual)
