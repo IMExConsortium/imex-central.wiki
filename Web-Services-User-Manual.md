@@ -1,5 +1,5 @@
 Current specification of the web services provided by the IMEx Central site is provided
-in the form of a [http://www.w3.org/TR/wsdl WSDL] file:  
+in the form of a [WSDL](http://www.w3.org/TR/wsdl) file:  
 
   * WS v1.0: https://imexcentral.org/icentral/ws-v10?wsdl
   * WS v2.0: https://imexcentral.org/icentral/ws-v20?wsdl
