@@ -37,11 +37,11 @@ available to the client's SSL-layer library as described [here](https://github.c
  
 ## Methods
 
-## Server Status
+### Server Status
 
  * [wiki:getServerStatus] (since WS 1.0)
 
-## Publication Management
+### Publication Management
 
  * [wiki:createPublicationById] (since WS 1.0)
  * [wiki:updatePublicationStatus] (since WS 1.0)
@@ -56,7 +56,7 @@ available to the client's SSL-layer library as described [here](https://github.c
  * [wiki:updatePublicationAdminUser] (since WS 1.0)
  * [wiki:updatePublicationAdminGroup] (since WS 1.0)
 
-## Attachment Management (introduced in WS 2.0)
+### Attachment Management (introduced in WS 2.0)
 
  * [wiki:addAttachment] (since WS 2.0)
  * [wiki:getAttachmentById] (since WS 2.0)
