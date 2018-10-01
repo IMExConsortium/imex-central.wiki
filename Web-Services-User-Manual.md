@@ -30,8 +30,8 @@ the server must be verified. The user name used for authentication is then used 
 ownership of the newly created publication records and to limit access to the individual 
 records, as specified in the Access Control List (ACL).  
  
-[http://en.wikipedia.org/wiki/Basic_access_authentication HTTP basic authentication] over 
-a secure [http://en.wikipedia.org/wiki/Https HTTPS] communication channel is used. NOTE: In 
+[HTTP basic authentication](http://en.wikipedia.org/wiki/Basic_access_authentication) over 
+a secure [HTTPS](http://en.wikipedia.org/wiki/Https) communication channel is used. NOTE: In 
 case a Java client is used, SSL certificate must be downloaded from the server and made 
 available to the client's SSL-layer library as described [wiki:sslclient here].   
  
