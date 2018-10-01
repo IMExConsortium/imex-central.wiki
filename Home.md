@@ -8,7 +8,7 @@ to exchange supplementary data files.  [ImexCentral](https://imexcentral.org/ice
 
 ## Users' Manual
 
-   * [wiki:GuiManual GUI User Manual]
+   * [GUI User Manual](https://imexcentral.org/icentral/page?id=help)
    * [wiki:WsManual Web Services User Manual]
    * [wiki:UserAccounts User Account Conventions]
 
