@@ -9,8 +9,8 @@ to exchange supplementary data files.  [ImexCentral](https://imexcentral.org/ice
 ## Users' Manual
 
    * [GUI User Manual](https://imexcentral.org/icentral/page?id=help)
-   * [wiki:WsManual Web Services User Manual]
-   * [wiki:UserAccounts User Account Conventions]
+   * [Web Services User Manual](https://github.com/IMExConsortium/imex-central/wiki/Web-Services-User-Manual)
+   * [User Account Conventions](https://github.com/IMExConsortium/imex-central/wiki/User-Account-Conventions)
 
 ## Maven artifacts
 Relevant [wiki:Maven_artifacts Maven artifacts] can be found on the public Archiva repository located at [https://imex.mbi.ucla.edu/archiva](https://imex.mbi.ucla.edu/archiva)
