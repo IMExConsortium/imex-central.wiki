@@ -6,7 +6,7 @@ in the form of a [WSDL](http://www.w3.org/TR/wsdl) file:
 
 ## Versioning
   
-Service version is returned by calling [wiki:getServerStatus] method. Major releases (1.x, 2.x, ...)
+Service version is returned by calling [getServerStatus](http://en.wikipedia.org/wiki/getServerStatus) method. Major releases (1.x, 2.x, ...)
 are API-compatible (ie any 1.x-based client can call any 1.x service). Minor versions correspond
 to the server implementation updates.
 
