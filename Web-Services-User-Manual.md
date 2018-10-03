@@ -47,11 +47,11 @@ available to the client's SSL-layer library as described [here](https://github.c
  * [updatePublicationStatus](https://github.com/IMExConsortium/imex-central/wiki/updatePublicationStatus) (since WS 1.0)
  * [getPublicationById](https://github.com/IMExConsortium/imex-central/wiki/getPublicationById) (since WS 1.0)
  * [getPublicationImexAccession](https://github.com/IMExConsortium/imex-central/wiki/getPublicationImexAccession) (since WS 1.0)
- * createPublication (''not implemented'') 
+ * createPublication (_not implemented_) 
  * [getPublicationByOwner](https://github.com/IMExConsortium/imex-central/wiki/getPublicationByOwner) (since WS 1.0; implemented in WS v2.0; NOTE: method signature changed in WS v2.0)
  * [getPublicationByStatus](https://github.com/IMExConsortium/imex-central/wiki/getPublicationByStatus) (since WS 1.0 implemented in WS v2.0; NOTE: method signature changed in WS v2.0)
- * queryPublication (''not implemented'') 
- * updatePublication (''not implemented'')
+ * queryPublication (_not implemented_) 
+ * updatePublication (_not implemented_)
  * [updatePublicationIdentifier](https://github.com/IMExConsortium/imex-central/wiki/updatePublicationIdentifier) (since WS 1.0)
  * [updatePublicationAdminUser](https://github.com/IMExConsortium/imex-central/wiki/updatePublicationAdminUser) (since WS 1.0)
  * [updatePublicationAdminGroup](https://github.com/IMExConsortium/imex-central/wiki/updatePublicationAdminGroup) (since WS 1.0)
@@ -61,8 +61,8 @@ available to the client's SSL-layer library as described [here](https://github.c
  * [addAttachment](https://github.com/IMExConsortium/imex-central/wiki/addAttachment) (since WS 2.0)
  * [getAttchmentById](https://github.com/IMExConsortium/imex-central/wiki/getAttchmentById) (since WS 2.0)
  * [getAttachmentByParent](https://github.com/IMExConsortium/imex-central/wiki/getAttachmentByParent) (since WS 2.0)
- * queryAttachment (''not implemented'')
- * dropAttachment (''not implemented'')
+ * queryAttachment (_not implemented_)
+ * dropAttachment (_not implemented_)
 
 Every method returns information about one or more publication records or throws a predefined 
 [service fault](https://github.com/IMExConsortium/imex-central/wiki/WSFaultCodes).
