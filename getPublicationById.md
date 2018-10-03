@@ -3,9 +3,9 @@ Find an already existing publication record(s) identified by a namespace/accessi
 ### Arguments
   
  * publication identifier, provided as a namespace/accession pair. Supported ientifiers:
-    * _imex_
-    * _pmid_
-    * _doi_
+    *  _imex_
+    *  _pmid_
+    *  _doi_
      
     
  
