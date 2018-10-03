@@ -69,14 +69,14 @@ Every method returns information about one or more publication records or throws
 
 ## Clients
 
- * a simple [https://imex.mbi.ucla.edu/trac/imexcentral/browser/trunk/scripts/client.pl  perl-based client]
+ * a simple [perl-based client](https://imex.mbi.ucla.edu/trac/imexcentral/browser/trunk/scripts/client.pl)
 
 ## Use Cases
   
- * create a record corresponding to an already published article with [http://en.wikipedia.org/wiki/PMID PMID] identifier already assigned 
- * update curation/processing status of a publication, given its [http://en.wikipedia.org/wiki/PMID PMID]identifier
- * assign IMEx accession to a publication, given its [http://en.wikipedia.org/wiki/PMID PMID] identifier
- * find existing publication record, given its [http://en.wikipedia.org/wiki/PMID PMID] identifier
+ * create a record corresponding to an already published article with [PMID](http://en.wikipedia.org/wiki/PMID) identifier already assigned 
+ * update curation/processing status of a publication, given its [PMID](http://en.wikipedia.org/wiki/PMID)identifier
+ * assign IMEx accession to a publication, given its [PMID](http://en.wikipedia.org/wiki/PMID) identifier
+ * find existing publication record, given its [PMID](http://en.wikipedia.org/wiki/PMID) identifier
  * find existing publication record, given its IMEx accession
 
 
