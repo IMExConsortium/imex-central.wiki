@@ -65,7 +65,7 @@ available to the client's SSL-layer library as described [here](https://github.c
  * dropAttachment (''not implemented'')
 
 Every method returns information about one or more publication records or throws a predefined 
-[wiki:WSFaultCodes service fault].
+[service fault](https://github.com/IMExConsortium/imex-central/wiki/WSFaultCodes).
 
 ## Clients
 
